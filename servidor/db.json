@@ -1,0 +1,34 @@
+{
+  "tareas": [
+    {
+      "id": 1,
+      "titulo": "Estudiar JavaScript",
+      "completada": false,
+      "fechaCreacion": "2026-05-19"
+    },
+    {
+      "id": 2,
+      "titulo": "Hacer los ejercicios CRUD",
+      "completada": false,
+      "fechaCreacion": "2026-05-19"
+    },
+    {
+      "id": 3,
+      "titulo": "Revisar la consola del navegador",
+      "completada": false,
+      "fechaCreacion": "2026-05-19"
+    },
+    {
+      "id": 4,
+      "titulo": "Entender el ciclo de vida de datos",
+      "completada": false,
+      "fechaCreacion": "2026-05-19"
+    },
+    {
+      "id": 5,
+      "titulo": "Completar la actividad",
+      "completada": false,
+      "fechaCreacion": "2026-05-19"
+    }
+  ]
+}

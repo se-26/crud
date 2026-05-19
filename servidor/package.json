@@ -1,0 +1,22 @@
+{
+  "name": "gestor-tareas-crud",
+  "version": "1.0.0",
+  "description": "Aplicación CRUD de gestión de tareas con Vanilla JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "open ../index.html || start ../index.html",
+    "dev": "json-server --watch db.json --port 3000"
+  },
+  "keywords": [
+    "crud",
+    "javascript",
+    "fetch",
+    "api",
+    "json"
+  ],
+  "author": "Estudiante de GFPI",
+  "license": "MIT",
+  "devDependencies": {
+    "json-server": "^0.17.3"
+  }
+}
