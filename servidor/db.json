@@ -2,7 +2,7 @@
   "tareas": [
     {
       "id": 1,
-      "titulo": "Estudiar JavaScript",
+      "titulo": "Estudiar Javascript",
       "completada": false,
       "fechaCreacion": "2026-05-19"
     },
@@ -29,6 +29,36 @@
       "titulo": "Completar la actividad",
       "completada": false,
       "fechaCreacion": "2026-05-19"
+    },
+    {
+      "titulo": "selena",
+      "completada": false,
+      "fechaCreacion": "2026-05-24",
+      "id": 6
+    },
+    {
+      "titulo": "selena",
+      "completada": false,
+      "fechaCreacion": "2026-05-24",
+      "id": 7
+    },
+    {
+      "titulo": "selena",
+      "completada": false,
+      "fechaCreacion": "2026-05-24",
+      "id": 8
+    },
+    {
+      "titulo": "selena",
+      "completada": false,
+      "fechaCreacion": "2026-05-24",
+      "id": 9
+    },
+    {
+      "titulo": "selena",
+      "completada": false,
+      "fechaCreacion": "2026-05-24",
+      "id": 10
     }
   ]
 }
